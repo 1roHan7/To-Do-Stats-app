@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">To-Do Stats</string>
+    <string name="tasks">Tasks</string>
+    <string name="analytics">Analytics</string>
+    <string name="add_task">Add Task</string>
+    <string name="task_title">Task Title</string>
+    <string name="repeat_type">Repeat Type</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="today_tasks">Today\'s Tasks</string>
+    <string name="all_tasks">All Tasks</string>
+    <string name="analytics_dashboard">Analytics Dashboard</string>
+    <string name="mark_done">Mark as Done Today</string>
+    <string name="recent_completions">Recent Completions</string>
+    <string name="task_details">Task Details</string>
+    <string name="created">Created</string>
+    <string name="repeat">Repeat</string>
+    <string name="back">Back</string>
+    <string name="select_days">Select Days</string>
+    <string name="time_period">Time Period</string>
+    <string name="stats_format">Stats: %1$d/%2$d - %3$d%%</string>
+</resources>
